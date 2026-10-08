@@ -6,6 +6,8 @@
 **Device used (from `check_setup.py`):** CUDA — NVIDIA GeForce RTX 5070 Ti, Windows with WSL2 (Ubuntu), 64 GB RAM.
 
 **Githubid: https://github.com/ssergenn3-coder**
+**Githubid: https://github.com/lyna-lab**
+
 
 
 ---
