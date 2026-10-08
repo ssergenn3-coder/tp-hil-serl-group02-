@@ -1,0 +1,9 @@
+wall_time,minutes,kind,value,note
+2026-10-08T16:08:02,0.0,start,,
+2026-10-08T16:13:14,5.2,successes_last10,0,
+2026-10-08T16:13:44,5.7,first_success,,
+2026-10-08T16:18:13,10.2,successes_last10,2,
+2026-10-08T16:23:22,15.34,successes_last10,9,
+2026-10-08T16:28:03,20.02,successes_last10,10,
+2026-10-08T16:33:04,25.04,successes_last10,10,
+2026-10-08T16:33:22,25.34,stop,,

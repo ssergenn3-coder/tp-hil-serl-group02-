@@ -1,0 +1,3 @@
+run,min_to_reward>=0.8,first_success_min (observer),n_interventions,human_effort_s
+group02_HIL,16.1,3.72,0,0.0
+group02_expB,,4.34,0,0.0
